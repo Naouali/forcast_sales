@@ -1,0 +1,15 @@
+{
+  "nominal_coverage": 80,
+  "uncalibrated_coverage": 63.67,
+  "option_a_levels": {
+    "lo_q": 0.05,
+    "hi_q": 0.95,
+    "coverage": 77.77066154297762,
+    "width": 1746.1022933178267
+  },
+  "option_a_test_coverage": 75.85,
+  "conformal_factor": 1.2946,
+  "option_b_test_coverage": 75.63,
+  "chosen": "wider_levels",
+  "pinball_q50": 274.036
+}

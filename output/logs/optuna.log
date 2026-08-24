@@ -1,0 +1,34 @@
+=== OPTUNA SEARCH (full scale) Wed Aug 19 20:18:12 CEST 2026 ===
+Optuna search: 40 trials, 120 min cap
+  fit      < 2015-04-30
+  tune-val 2015-04-30 .. 2015-05-30
+  reserved 2015-05-31 .. 2015-06-30  (untouched)
+  test     2015-07-01 .. 2015-07-31  (untouched)
+  fit rows 758,786 | val rows 26,963
+
+  [  0/40] WMAPE  7.922%  rounds 1697  lr 0.050 leaves 128 minleaf  50
+  [  1/40] WMAPE  8.352%  rounds 1423  lr 0.028 leaves 446 minleaf 119
+  [  2/40] WMAPE  8.310%  rounds 2227  lr 0.068 leaves  32 minleaf 271
+  [  3/40] WMAPE  7.637%  rounds 2915  lr 0.032 leaves  69 minleaf  79
+  [  4/40] WMAPE  8.097%  rounds 2616  lr 0.040 leaves 162 minleaf  11
+  [  5/40] WMAPE  7.894%  rounds 3574  lr 0.023 leaves  40 minleaf 101
+  [  6/40] WMAPE  7.943%  rounds 1055  lr 0.060 leaves  73 minleaf  57
+  [  7/40] WMAPE  7.957%  rounds 1332  lr 0.050 leaves 411 minleaf  13
+  [  8/40] WMAPE  7.588%  rounds 3999  lr 0.012 leaves  62 minleaf  27
+  [  9/40] WMAPE  7.581%  rounds 3975  lr 0.010 leaves 232 minleaf  24
+  [ 10/40] WMAPE  8.072%  rounds  551  lr 0.110 leaves 225 minleaf  25
+  [ 11/40] WMAPE  7.544%  rounds 3997  lr 0.010 leaves 241 minleaf  26
+  [ 12/40] WMAPE  7.569%  rounds 3696  lr 0.010 leaves 251 minleaf  30
+  [ 13/40] WMAPE  7.728%  rounds 3899  lr 0.017 leaves 281 minleaf  38
+  [ 14/40] WMAPE  8.506%  rounds 3993  lr 0.016 leaves 315 minleaf  17
+  [ 15/40] WMAPE  7.585%  rounds 3984  lr 0.016 leaves 170 minleaf  18
+  [ 16/40] WMAPE  7.827%  rounds 3998  lr 0.010 leaves 102 minleaf  35
+  [ 17/40] WMAPE  7.912%  rounds 1834  lr 0.021 leaves 349 minleaf 198
+  [ 18/40] WMAPE  8.456%  rounds  308  lr 0.133 leaves 499 minleaf  54
+  [ 19/40] WMAPE  7.879%  rounds 4000  lr 0.014 leaves 191 minleaf  17
+  [ 20/40] WMAPE  8.066%  rounds 3935  lr 0.020 leaves 115 minleaf  37
+  [ 21/40] WMAPE  7.608%  rounds 3111  lr 0.011 leaves 251 minleaf  24
+  [ 22/40] WMAPE  7.487%  rounds 3946  lr 0.013 leaves 223 minleaf  29
+  [ 23/40] WMAPE  7.668%  rounds 3998  lr 0.012 leaves 145 minleaf  32
+  [ 24/40] WMAPE  7.483%  rounds 3987  lr 0.014 leaves 203 minleaf  46
+  [ 25/40] WMAPE  7.676%  rounds 3951  lr 0.014 leaves 202 minleaf  45

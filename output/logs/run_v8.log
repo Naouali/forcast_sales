@@ -1,0 +1,307 @@
+=== FINAL RUN v8 (+ Christmas features) 1115 stores : Tue Aug 18 22:22:53 CEST 2026 ===
+--- audit
+Building features for audit...
+
+1. Lag features must not reach inside the horizon
+  [PASS] lag_42 >= 42
+  [PASS] lag_49 >= 42
+  [PASS] lag_56 >= 42
+  [PASS] lag_63 >= 42
+  [PASS] lag_70 >= 42
+  [PASS] lag_91 >= 42
+  [PASS] lag_182 >= 42
+  [PASS] lag_364 >= 42
+  [PASS] dow_lag_42 >= 42
+  [PASS] dow_lag_49 >= 42
+  [PASS] dow_lag_56 >= 42
+
+2. Weather must be absent (no 42-day forecast exists)
+  [FAIL] no weather-derived features -- ['is_easter_window']
+
+3. Same-day outcome columns must not be features
+  [PASS] 'Sales' not in FEATURES
+  [PASS] 'Customers' not in FEATURES
+  [PASS] 'Open' not in FEATURES
+
+4. Empirical shift check: lag values must equal past actuals
+  [PASS] lag_42 == Sales.shift(42) -- 900 rows compared
+  [PASS] lag_364 == Sales.shift(364) -- 578 rows compared
+
+5. Rolling windows must not touch the horizon window
+  [PASS] roll_mean_7 newest input is 42d old -- 899 rows compared
+  [PASS] roll_mean_28 newest input is 42d old -- 892 rows compared
+  [PASS] roll_mean_91 newest input is 42d old -- 871 rows compared
+
+6. School-regime features must derive only from the calendar
+  [PASS] school_spell_len present
+  [PASS] school_day_idx present
+  [PASS] school_spell_frac present
+  [PASS] is_long_break present
+  [PASS] is_short_break present
+  [PASS] is_summer_break present
+  [PASS] summer_break_depth present
+  [PASS] days_since_school_break present
+  [PASS] days_to_school_break present
+  [PASS] is_back_to_school present
+  [PASS] back_to_school_ramp present
+  [PASS] school_x_month present
+  [PASS] school_x_dow present
+  [PASS] days_since_school_break == 0 on holiday days
+  [PASS] days_to_school_break == 0 on holiday days
+  [PASS] is_back_to_school never overlaps a holiday
+  [PASS] SchoolHoliday is integer dtype -- int64
+  [PASS] Open is integer dtype -- int64
+  [PASS] Promo is integer dtype -- int64
+  [PASS] is_gap is integer dtype -- int64
+  [PASS] school_spell_frac within [0,1]
+  [PASS] is_summer_break implies SchoolHoliday
+
+6b. Calendar reindexing must not corrupt the series
+  [PASS] shift(42) spans exactly 42 calendar days -- min 42 max 42
+  [PASS] shift(364) spans exactly 364 calendar days -- min 364 max 364
+  [PASS] inserted gap rows carry NaN Sales (not 0)
+  [PASS] inserted gap rows are Open==0
+  [PASS] no gap row is trainable -- 844,392 trainable rows
+
+6c. Moving-feast features must be purely calendrical
+  [PASS] computus(2013) == 2013-03-31 -- 2013-03-31
+  [PASS] computus(2014) == 2014-04-20 -- 2014-04-20
+  [PASS] computus(2015) == 2015-04-05 -- 2015-04-05
+  [PASS] days_to_easter == 0 on Easter Sunday
+  [PASS] days_to_easter has no NaN
+  [PASS] easter_runup only fires before Easter
+  [PASS] days_to_xmas == 0 on Dec 25
+  [PASS] xmas_runup only fires D-14..D-2
+  [PASS] xmas_eve only fires on Dec 24
+  [PASS] xmas_runup_depth within [0,1]
+
+7. Store-tendency features must stay behind the horizon
+  [PASS] level_182 newest input is 42d old -- 871 rows compared
+  [PASS] level_364 newest input is 42d old -- 871 rows compared
+  [PASS] ewm_28 newest input is 42d old -- 891 rows compared
+  [PASS] ewm_91 newest input is 42d old -- 891 rows compared
+  [PASS] dow_level_8 shift spans >= 42 calendar days -- min gap 42d
+  [PASS] store_drift declared in FEATURES
+  [PASS] store_dow_drift declared in FEATURES
+  [PASS] store_mean_recent declared in FEATURES
+  [PASS] store_dow_mean_recent declared in FEATURES
+
+8. Correlation screen: no feature should track same-day Sales
+  [PASS] no |corr| > 0.97 with Sales -- max correlation within normal range
+
+============================================================
+LEAKAGE AUDIT FAILED: 1 check(s)
+  - no weather-derived features
+--- train
+Using default params (run tune.py to search)
+Building features...
+  loaded 1,050,330 rows / 1115 stores
+  844,392 open-day rows, 2013-01-01 -> 2015-07-31
+
+Fold 0: train<2015-06-20 (804,110) | test 2015-06-20..2015-07-31 (40,282)
+    early stop @ 1447 rounds (val WMAPE 7.18%)
+    LightGBM           MAE    526.6  RMSE    798.6  WMAPE   7.55%  sMAPE   7.71%
+    SeasonalNaive364   MAE    858.4  RMSE   1324.0  WMAPE  12.30%  sMAPE  12.92%
+    StoreDOWMean       MAE   1254.2  RMSE   1664.7  WMAPE  17.97%  sMAPE  17.82%
+
+Fold 1: train<2015-05-09 (766,637) | test 2015-05-09..2015-06-19 (37,473)
+    early stop @ 1570 rounds (val WMAPE 8.07%)
+    LightGBM           MAE    530.0  RMSE    752.4  WMAPE   7.28%  sMAPE   7.55%
+    SeasonalNaive364   MAE   1357.0  RMSE   2302.8  WMAPE  18.64%  sMAPE  27.60%
+    StoreDOWMean       MAE   1114.2  RMSE   1496.9  WMAPE  15.30%  sMAPE  15.36%
+
+Fold 2: train<2015-03-28 (729,593) | test 2015-03-28..2015-05-08 (37,044)
+    early stop @ 1145 rounds (val WMAPE 6.84%)
+    LightGBM           MAE    635.8  RMSE    956.2  WMAPE   8.31%  sMAPE   8.25%
+    SeasonalNaive364   MAE   1769.9  RMSE   3011.4  WMAPE  23.13%  sMAPE  32.00%
+    StoreDOWMean       MAE   1531.5  RMSE   2044.5  WMAPE  20.01%  sMAPE  20.46%
+
+Fold autumn0: train<2014-10-15 (587,958) | test 2014-10-15..2014-11-25 (33,153)
+    early stop @ 1484 rounds (val WMAPE 7.00%)
+    LightGBM           MAE    484.3  RMSE    674.5  WMAPE   7.00%  sMAPE   7.13%
+    SeasonalNaive364   MAE   1311.9  RMSE   2008.9  WMAPE  18.96%  sMAPE  20.79%
+    StoreDOWMean       MAE   1025.6  RMSE   1353.7  WMAPE  14.82%  sMAPE  14.95%
+
+Fold autumn1: train<2014-12-01 (624,868) | test 2014-12-01..2015-01-11 (32,163)
+    early stop @ 1277 rounds (val WMAPE 7.96%)
+    LightGBM           MAE    846.2  RMSE   1181.6  WMAPE  10.27%  sMAPE  10.66%
+    SeasonalNaive364   MAE   1499.5  RMSE   2498.8  WMAPE  18.20%  sMAPE  27.63%
+    StoreDOWMean       MAE   1967.8  RMSE   2670.4  WMAPE  23.89%  sMAPE  24.68%
+
+Early-stopping rounds per fold (WMAPE-driven): {'0': 1447, '1': 1570, '2': 1145, 'autumn0': 1484, 'autumn1': 1277}
+
+================================================================
+BACKTEST MEAN ACROSS 3 FOLDS (42-day horizon)
+================================================================
+                      mae     rmse  wmape  smape
+model                                           
+LightGBM           564.13   835.70   7.71   7.84
+StoreDOWMean      1299.95  1735.37  17.76  17.88
+SeasonalNaive364  1328.43  2212.76  18.02  24.18
+
+Autumn origin (back-to-school regime), reported separately:
+                      mae     rmse  wmape  smape
+model                                           
+LightGBM           665.27   928.07   8.64   8.89
+SeasonalNaive364  1405.65  2253.84  18.58  24.21
+StoreDOWMean      1496.70  2012.08  19.35  19.81
+
+Best model beats seasonal-naive by 57.5% MAE / 57.2% WMAPE
+
+WMAPE by school regime (LightGBM):
+  summer break     n= 13,304  WMAPE   7.25%
+  back-to-school   n=  3,254  WMAPE   7.08%
+  short break      n= 38,321  WMAPE   9.40%
+  regular term     n=136,733  WMAPE   7.69%
+
+Fitting quantile models for staffing bounds...
+  q0.1  pinball loss   121.87
+  q0.5  pinball loss   264.17
+  q0.9  pinball loss   145.11
+  P10-P90 empirical coverage: 65.3%  (nominal 80%)
+
+Top 12 features by gain:
+store_dow_mean           4916729.0
+Store                    2865654.0
+Promo                    1260522.0
+store_dow_mean_recent    1040415.0
+day                       506087.0
+store_median              505642.0
+month                     384751.0
+dow                       334782.0
+day_of_year               272208.0
+lag_364                   206623.0
+promo_streak              197063.0
+yr_sin                    152671.0
+
+Artifacts written to /Users/noualinabil/Soojood/forcast_sales/output
+--- forecast
+Fitting on 766,637 rows (< 2015-05-09)
+  WMAPE early stop @ 2550 rounds
+Conformal quantile 0.8500 (target 0.80 + safety 0.050) -> factor 1.552
+
+42-day forecast window 2015-06-20 .. 2015-07-31
+  MAE   541.6
+  WMAPE 7.76%
+  sMAPE 7.98%
+  P10-P90 coverage 83.4% (target 80%)
+
+Chain-level daily total, first 10 days:
+                actual    forecast       lo_80       hi_80  err_pct
+Date                                                               
+2015-06-20   6390661.0   6472270.0   5594784.0   7335534.0     1.28
+2015-06-21    249849.0    242351.0    191459.0    290326.0    -3.00
+2015-06-22   6552538.0   6595622.0   5738198.0   7355592.0     0.66
+2015-06-23   6292372.0   6150823.0   5379721.0   6905545.0    -2.25
+2015-06-24   6257424.0   6132415.0   5285411.0   6937651.0    -2.00
+2015-06-25   6211764.0   6225008.0   5309946.0   7108296.0     0.21
+2015-06-26   6634687.0   6643647.0   5912506.0   7410809.0     0.14
+2015-06-27   6538314.0   6647881.0   5657422.0   7650417.0     1.68
+2015-06-28    262669.0    253299.0    202199.0    300945.0    -3.57
+2015-06-29  11916672.0  11778256.0  10161621.0  13138478.0    -1.16
+
+Daily total MAPE:  4.07%
+Daily total WMAPE: 3.55%
+
+Written: forecast_42d.csv, forecast_daily_total.csv
+--- periods
+114,799 predictions | 2015-03-28 .. 2015-07-31
+
+======================================================================
+HORIZON WEEK  (how far ahead -- the 42-day lead time profile)
+======================================================================
+             days_ahead  wmape      mae  bias_pct      n
+horizon_week                                            
+1                   1-7  9.230  666.694    -5.180  17976
+2                  8-14  7.467  568.122    -1.412  19078
+3                 15-21  7.802  534.062    -2.071  19077
+4                 22-28  7.102  519.201    -1.819  19468
+5                 29-35  7.452  500.698    -2.316  19058
+6                 36-42  7.411  593.983    -1.644  20142
+
+  raw trend: -0.281 pp WMAPE per week of lead time
+
+  composition per horizon week (the confound):
+           promo_rate  school_rate
+lead_week                         
+1               0.249        0.238
+2               0.584        0.314
+3               0.292        0.179
+4               0.537        0.181
+5               0.235        0.182
+6               0.829        0.222
+
+  WMAPE by horizon week x fold (same lead time, different calendar):
+fold          0     1      2
+lead_week                   
+1          6.21  9.30  11.36
+2          7.44  5.83   9.72
+3          9.20  8.06   6.51
+4          7.03  7.66   6.43
+5          7.62  6.96   7.73
+6          7.78  6.57   7.87
+
+  WMAPE per horizon week, holiday weeks removed:
+lead_week
+1    6.630
+2    6.800
+3    7.659
+4    6.834
+5    7.134
+6    6.975
+  slope excluding holiday weeks: +0.054 pp per week (raw was -0.281)
+  -> error is essentially FLAT across the 42-day horizon.
+     The raw downward slope is a CALENDAR ARTIFACT: horizon
+     weeks contain different promo/holiday mixes (see above),
+     not evidence that distant forecasts are more accurate.
+
+======================================================================
+CALENDAR WEEK  (store level)
+======================================================================
+           wmape       mae  bias_pct     n      volume  chain_wmape  chain_bias_pct  hol_rate  promo_rate
+cal_week                                                                                                 
+2015-W13   6.362   391.351    -1.353  1147   7055335.0        1.628          -1.353     0.000       0.000
+2015-W14  12.663  1259.182    -9.924  5624  55923085.0        9.972          -9.924     0.003       0.796
+2015-W15   7.660   474.090    -1.538  5636  34879894.0        3.890          -1.538     0.006       0.000
+2015-W16   6.404   497.332    -1.954  6720  52185098.0        3.502          -1.954     0.000       0.829
+2015-W17   6.490   364.688    -1.933  6722  37771145.0        2.339          -1.933     0.000       0.000
+2015-W18   9.520   846.507    -7.134  5627  50032452.0        7.139          -7.134     0.004       0.796
+2015-W19   6.187   488.667     0.214  6714  53033320.0        2.609           0.214     0.000       0.829
+2015-W20   9.416   621.613    -5.822  5636  37206131.0        6.949          -5.822     0.006       0.000
+2015-W21   5.829   446.622    -0.538  6722  51500623.0        1.792          -0.538     0.000       0.829
+2015-W22   8.149   550.870    -0.780  5640  38125401.0        3.628          -0.780     0.006       0.000
+2015-W23   7.731   658.011    -2.482  6039  51400738.0        3.918          -2.482     0.014       0.810
+2015-W24   6.807   412.207     1.816  6720  40696818.0        2.620           1.816     0.000       0.000
+2015-W25   6.467   511.463    -1.619  6716  53115445.0        2.859          -1.619     0.000       0.829
+2015-W26   6.189   357.000     0.400  6718  38749768.0        1.150           0.400     0.000       0.000
+2015-W27   8.203   679.778     0.376  6720  55690481.0        3.938           0.376     0.000       0.829
+2015-W28   8.426   519.388    -3.723  6715  41391282.0        5.121          -3.723     0.000       0.000
+2015-W29   7.044   546.097    -1.714  6708  52008419.0        3.345          -1.714     0.000       0.829
+2015-W30   7.861   461.636    -3.201  6710  39402115.0        3.507          -3.201     0.000       0.000
+2015-W31   7.578   643.153    -1.765  5565  47230923.0        3.476          -1.765     0.000       1.000
+
+  worst cal_week: 2015-W14 (12.66%)  |  best: 2015-W21 (5.83%)  |  spread 6.83pp
+
+======================================================================
+CALENDAR MONTH  (store level)
+======================================================================
+           wmape      mae  bias_pct      n       volume  chain_wmape  chain_bias_pct  hol_rate  promo_rate
+cal_month                                                                                                 
+2015-03    8.067  732.147    -2.985   3377   30649701.0        3.048          -2.985     0.000       0.660
+2015-04    8.446  620.698    -4.601  26931  197918886.0        5.514          -4.601     0.002       0.456
+2015-05    7.647  558.896    -2.172  25880  189143897.0        4.102          -2.172     0.003       0.431
+2015-06    6.913  504.329    -0.907  28423  207363373.0        2.775          -0.907     0.003       0.447
+2015-07    7.836  551.155    -1.732  30188  212322616.0        3.940          -1.732     0.000       0.479
+
+  worst cal_month: 2015-04 (8.45%)  |  best: 2015-06 (6.91%)  |  spread 1.53pp
+
+======================================================================
+overall store-level WMAPE : 7.717%
+overall chain-daily WMAPE : 4.027%
+  (chain is lower because per-store errors partly cancel when summed)
+
+Written: wmape_by_horizon_week.csv, wmape_by_calendar_week.csv,
+         wmape_by_calendar_month.csv, wmape_periods.json
+--- plot
+Written /Users/noualinabil/Soojood/forcast_sales/output/forecast_report.png
+=== DONE Tue Aug 18 22:42:21 CEST 2026 ===

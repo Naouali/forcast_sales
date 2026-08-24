@@ -1,0 +1,362 @@
+{
+  "horizon_week": [
+    {
+      "horizon_week": 1,
+      "wmape": 9.23,
+      "mae": 666.694,
+      "bias_pct": -5.18,
+      "n": 17976,
+      "volume": 129845331.0,
+      "days_ahead": "1-7"
+    },
+    {
+      "horizon_week": 2,
+      "wmape": 7.467,
+      "mae": 568.122,
+      "bias_pct": -1.412,
+      "n": 19078,
+      "volume": 145160098.0,
+      "days_ahead": "8-14"
+    },
+    {
+      "horizon_week": 3,
+      "wmape": 7.802,
+      "mae": 534.062,
+      "bias_pct": -2.071,
+      "n": 19077,
+      "volume": 130579904.0,
+      "days_ahead": "15-21"
+    },
+    {
+      "horizon_week": 4,
+      "wmape": 7.102,
+      "mae": 519.201,
+      "bias_pct": -1.819,
+      "n": 19468,
+      "volume": 142323399.0,
+      "days_ahead": "22-28"
+    },
+    {
+      "horizon_week": 5,
+      "wmape": 7.452,
+      "mae": 500.698,
+      "bias_pct": -2.316,
+      "n": 19058,
+      "volume": 128057828.0,
+      "days_ahead": "29-35"
+    },
+    {
+      "horizon_week": 6,
+      "wmape": 7.411,
+      "mae": 593.983,
+      "bias_pct": -1.644,
+      "n": 20142,
+      "volume": 161431913.0,
+      "days_ahead": "36-42"
+    }
+  ],
+  "horizon_slope_pp_per_week": -0.2811,
+  "horizon_slope_excl_holidays": 0.0543,
+  "horizon_wmape_excl_holidays": {
+    "1": 6.63,
+    "2": 6.8,
+    "3": 7.659,
+    "4": 6.834,
+    "5": 7.134,
+    "6": 6.975
+  },
+  "cal_week": [
+    {
+      "cal_week": "2015-W13",
+      "wmape": 6.362,
+      "mae": 391.351,
+      "bias_pct": -1.353,
+      "n": 1147,
+      "volume": 7055335.0,
+      "chain_wmape": 1.628,
+      "chain_bias_pct": -1.353,
+      "hol_rate": 0.0,
+      "promo_rate": 0.0
+    },
+    {
+      "cal_week": "2015-W14",
+      "wmape": 12.663,
+      "mae": 1259.182,
+      "bias_pct": -9.924,
+      "n": 5624,
+      "volume": 55923085.0,
+      "chain_wmape": 9.972,
+      "chain_bias_pct": -9.924,
+      "hol_rate": 0.003,
+      "promo_rate": 0.796
+    },
+    {
+      "cal_week": "2015-W15",
+      "wmape": 7.66,
+      "mae": 474.09,
+      "bias_pct": -1.538,
+      "n": 5636,
+      "volume": 34879894.0,
+      "chain_wmape": 3.89,
+      "chain_bias_pct": -1.538,
+      "hol_rate": 0.006,
+      "promo_rate": 0.0
+    },
+    {
+      "cal_week": "2015-W16",
+      "wmape": 6.404,
+      "mae": 497.332,
+      "bias_pct": -1.954,
+      "n": 6720,
+      "volume": 52185098.0,
+      "chain_wmape": 3.502,
+      "chain_bias_pct": -1.954,
+      "hol_rate": 0.0,
+      "promo_rate": 0.829
+    },
+    {
+      "cal_week": "2015-W17",
+      "wmape": 6.49,
+      "mae": 364.688,
+      "bias_pct": -1.933,
+      "n": 6722,
+      "volume": 37771145.0,
+      "chain_wmape": 2.339,
+      "chain_bias_pct": -1.933,
+      "hol_rate": 0.0,
+      "promo_rate": 0.0
+    },
+    {
+      "cal_week": "2015-W18",
+      "wmape": 9.52,
+      "mae": 846.507,
+      "bias_pct": -7.134,
+      "n": 5627,
+      "volume": 50032452.0,
+      "chain_wmape": 7.139,
+      "chain_bias_pct": -7.134,
+      "hol_rate": 0.004,
+      "promo_rate": 0.796
+    },
+    {
+      "cal_week": "2015-W19",
+      "wmape": 6.187,
+      "mae": 488.667,
+      "bias_pct": 0.214,
+      "n": 6714,
+      "volume": 53033320.0,
+      "chain_wmape": 2.609,
+      "chain_bias_pct": 0.214,
+      "hol_rate": 0.0,
+      "promo_rate": 0.829
+    },
+    {
+      "cal_week": "2015-W20",
+      "wmape": 9.416,
+      "mae": 621.613,
+      "bias_pct": -5.822,
+      "n": 5636,
+      "volume": 37206131.0,
+      "chain_wmape": 6.949,
+      "chain_bias_pct": -5.822,
+      "hol_rate": 0.006,
+      "promo_rate": 0.0
+    },
+    {
+      "cal_week": "2015-W21",
+      "wmape": 5.829,
+      "mae": 446.622,
+      "bias_pct": -0.538,
+      "n": 6722,
+      "volume": 51500623.0,
+      "chain_wmape": 1.792,
+      "chain_bias_pct": -0.538,
+      "hol_rate": 0.0,
+      "promo_rate": 0.829
+    },
+    {
+      "cal_week": "2015-W22",
+      "wmape": 8.149,
+      "mae": 550.87,
+      "bias_pct": -0.78,
+      "n": 5640,
+      "volume": 38125401.0,
+      "chain_wmape": 3.628,
+      "chain_bias_pct": -0.78,
+      "hol_rate": 0.006,
+      "promo_rate": 0.0
+    },
+    {
+      "cal_week": "2015-W23",
+      "wmape": 7.731,
+      "mae": 658.011,
+      "bias_pct": -2.482,
+      "n": 6039,
+      "volume": 51400738.0,
+      "chain_wmape": 3.918,
+      "chain_bias_pct": -2.482,
+      "hol_rate": 0.014,
+      "promo_rate": 0.81
+    },
+    {
+      "cal_week": "2015-W24",
+      "wmape": 6.807,
+      "mae": 412.207,
+      "bias_pct": 1.816,
+      "n": 6720,
+      "volume": 40696818.0,
+      "chain_wmape": 2.62,
+      "chain_bias_pct": 1.816,
+      "hol_rate": 0.0,
+      "promo_rate": 0.0
+    },
+    {
+      "cal_week": "2015-W25",
+      "wmape": 6.467,
+      "mae": 511.463,
+      "bias_pct": -1.619,
+      "n": 6716,
+      "volume": 53115445.0,
+      "chain_wmape": 2.859,
+      "chain_bias_pct": -1.619,
+      "hol_rate": 0.0,
+      "promo_rate": 0.829
+    },
+    {
+      "cal_week": "2015-W26",
+      "wmape": 6.189,
+      "mae": 357.0,
+      "bias_pct": 0.4,
+      "n": 6718,
+      "volume": 38749768.0,
+      "chain_wmape": 1.15,
+      "chain_bias_pct": 0.4,
+      "hol_rate": 0.0,
+      "promo_rate": 0.0
+    },
+    {
+      "cal_week": "2015-W27",
+      "wmape": 8.203,
+      "mae": 679.778,
+      "bias_pct": 0.376,
+      "n": 6720,
+      "volume": 55690481.0,
+      "chain_wmape": 3.938,
+      "chain_bias_pct": 0.376,
+      "hol_rate": 0.0,
+      "promo_rate": 0.829
+    },
+    {
+      "cal_week": "2015-W28",
+      "wmape": 8.426,
+      "mae": 519.388,
+      "bias_pct": -3.723,
+      "n": 6715,
+      "volume": 41391282.0,
+      "chain_wmape": 5.121,
+      "chain_bias_pct": -3.723,
+      "hol_rate": 0.0,
+      "promo_rate": 0.0
+    },
+    {
+      "cal_week": "2015-W29",
+      "wmape": 7.044,
+      "mae": 546.097,
+      "bias_pct": -1.714,
+      "n": 6708,
+      "volume": 52008419.0,
+      "chain_wmape": 3.345,
+      "chain_bias_pct": -1.714,
+      "hol_rate": 0.0,
+      "promo_rate": 0.829
+    },
+    {
+      "cal_week": "2015-W30",
+      "wmape": 7.861,
+      "mae": 461.636,
+      "bias_pct": -3.201,
+      "n": 6710,
+      "volume": 39402115.0,
+      "chain_wmape": 3.507,
+      "chain_bias_pct": -3.201,
+      "hol_rate": 0.0,
+      "promo_rate": 0.0
+    },
+    {
+      "cal_week": "2015-W31",
+      "wmape": 7.578,
+      "mae": 643.153,
+      "bias_pct": -1.765,
+      "n": 5565,
+      "volume": 47230923.0,
+      "chain_wmape": 3.476,
+      "chain_bias_pct": -1.765,
+      "hol_rate": 0.0,
+      "promo_rate": 1.0
+    }
+  ],
+  "cal_month": [
+    {
+      "cal_month": "2015-03",
+      "wmape": 8.067,
+      "mae": 732.147,
+      "bias_pct": -2.985,
+      "n": 3377,
+      "volume": 30649701.0,
+      "chain_wmape": 3.048,
+      "chain_bias_pct": -2.985,
+      "hol_rate": 0.0,
+      "promo_rate": 0.66
+    },
+    {
+      "cal_month": "2015-04",
+      "wmape": 8.446,
+      "mae": 620.698,
+      "bias_pct": -4.601,
+      "n": 26931,
+      "volume": 197918886.0,
+      "chain_wmape": 5.514,
+      "chain_bias_pct": -4.601,
+      "hol_rate": 0.002,
+      "promo_rate": 0.456
+    },
+    {
+      "cal_month": "2015-05",
+      "wmape": 7.647,
+      "mae": 558.896,
+      "bias_pct": -2.172,
+      "n": 25880,
+      "volume": 189143897.0,
+      "chain_wmape": 4.102,
+      "chain_bias_pct": -2.172,
+      "hol_rate": 0.003,
+      "promo_rate": 0.431
+    },
+    {
+      "cal_month": "2015-06",
+      "wmape": 6.913,
+      "mae": 504.329,
+      "bias_pct": -0.907,
+      "n": 28423,
+      "volume": 207363373.0,
+      "chain_wmape": 2.775,
+      "chain_bias_pct": -0.907,
+      "hol_rate": 0.003,
+      "promo_rate": 0.447
+    },
+    {
+      "cal_month": "2015-07",
+      "wmape": 7.836,
+      "mae": 551.155,
+      "bias_pct": -1.732,
+      "n": 30188,
+      "volume": 212322616.0,
+      "chain_wmape": 3.94,
+      "chain_bias_pct": -1.732,
+      "hol_rate": 0.0,
+      "promo_rate": 0.479
+    }
+  ],
+  "overall_store_wmape": 7.7174,
+  "overall_chain_wmape": 4.0275
+}

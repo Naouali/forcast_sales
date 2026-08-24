@@ -1,0 +1,19 @@
+{
+  "date": "2026-08-19",
+  "horizon_days": 31,
+  "n_stores": 30,
+  "n_store_days": 2293,
+  "date_range": [
+    "2015-04-30",
+    "2015-07-31"
+  ],
+  "store_level_wmape": 9.511,
+  "chain_level_wmape": 6.175,
+  "median_store_wmape": 9.483,
+  "p95_store_wmape": 11.779,
+  "worst_store": 57,
+  "worst_store_wmape": 13.565,
+  "median_daily_bias_pct": -0.187,
+  "store_weeks_over_25pct": 3,
+  "store_weeks_total": 390
+}

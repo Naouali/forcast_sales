@@ -1,0 +1,588 @@
+province,region,date,scope,description
+alava,PV,2027-01-01,national,Año nuevo
+alava,PV,2027-01-06,national,Epifanía del Señor
+alava,PV,2027-04-28,local,San Prudencio
+alava,PV,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+alava,PV,2027-08-05,local,Virgen Blanca
+alava,PV,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+alava,PV,2027-10-12,national,Fiesta Nacional Española
+alava,PV,2027-10-25,regional,Día del País Vasco
+alava,PV,2027-11-01,national,Día de Todos los Santos
+alava,PV,2027-12-06,national,Día de la Constitución Española
+alava,PV,2027-12-08,national,Inmaculada Concepción
+albacete,CM,2027-01-01,national,Año nuevo
+albacete,CM,2027-01-06,national,Epifanía del Señor
+albacete,CM,2027-03-19,regional,San José
+albacete,CM,2027-05-31,regional,Día de la Región de Castilla la Mancha
+albacete,CM,2027-06-24,local,San Juan
+albacete,CM,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+albacete,CM,2027-09-08,local,Virgen de los Llanos
+albacete,CM,2027-10-12,national,Fiesta Nacional Española
+albacete,CM,2027-11-01,national,Día de Todos los Santos
+albacete,CM,2027-12-06,national,Día de la Constitución Española
+albacete,CM,2027-12-08,national,Inmaculada Concepción
+alicante,VC,2027-01-01,national,Año nuevo
+alicante,VC,2027-01-06,national,Epifanía del Señor
+alicante,VC,2027-03-19,regional,San José
+alicante,VC,2027-05-01,regional,Fiesta del Trabajo
+alicante,VC,2027-05-05,local,Santa Faz
+alicante,VC,2027-06-24,local,San Juan
+alicante,VC,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+alicante,VC,2027-10-12,national,Fiesta Nacional Española
+alicante,VC,2027-11-01,national,Día de Todos los Santos
+alicante,VC,2027-12-06,national,Día de la Constitución Española
+alicante,VC,2027-12-08,national,Inmaculada Concepción
+almeria,AN,2027-01-01,national,Año nuevo
+almeria,AN,2027-01-06,national,Epifanía del Señor
+almeria,AN,2027-03-01,regional,Día de Andalucía (se traslada al lunes)
+almeria,AN,2027-05-01,regional,Día del trabajo
+almeria,AN,2027-06-24,local,San Juan
+almeria,AN,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+almeria,AN,2027-08-27,local,Virgen del Mar
+almeria,AN,2027-10-12,national,Fiesta Nacional Española
+almeria,AN,2027-11-01,national,Día de Todos los Santos
+almeria,AN,2027-12-06,national,Día de la Constitución Española
+almeria,AN,2027-12-08,national,Inmaculada Concepción
+almeria,AN,2027-12-25,regional,Natividad del Señor
+asturias,AS,2027-01-01,national,Año nuevo
+asturias,AS,2027-01-06,national,Epifanía del Señor
+asturias,AS,2027-05-01,regional,Fiesta del Trabajo
+asturias,AS,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+asturias,AS,2027-09-08,regional,Día de Asturias
+asturias,AS,2027-10-12,national,Fiesta Nacional Española
+asturias,AS,2027-11-01,national,Día de Todos los Santos
+asturias,AS,2027-12-06,national,Día de la Constitución Española
+asturias,AS,2027-12-08,national,Inmaculada Concepción
+asturias,AS,2027-12-25,regional,Natividad del Señor
+avila,CL,2027-01-01,national,Año nuevo
+avila,CL,2027-01-06,national,Epifanía del Señor
+avila,CL,2027-04-23,regional,Día de Castilla León
+avila,CL,2027-05-03,local,San Segundo (se traslada al lunes)
+avila,CL,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+avila,CL,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+avila,CL,2027-10-12,national,Fiesta Nacional Española
+avila,CL,2027-10-15,local,Santa Teresa de Jesús
+avila,CL,2027-11-01,national,Día de Todos los Santos
+avila,CL,2027-12-06,national,Día de la Constitución Española
+avila,CL,2027-12-08,national,Inmaculada Concepción
+avila,CL,2027-12-25,regional,Natividad del Señor
+badajoz,EX,2027-01-01,national,Año nuevo
+badajoz,EX,2027-01-06,national,Epifanía del Señor
+badajoz,EX,2027-05-01,regional,Fiesta del Trabajo
+badajoz,EX,2027-06-24,local,San Juan
+badajoz,EX,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+badajoz,EX,2027-09-08,regional,Día de Extremadura
+badajoz,EX,2027-10-12,national,Fiesta Nacional Española
+badajoz,EX,2027-11-01,national,Día de Todos los Santos
+badajoz,EX,2027-12-06,national,Día de la Constitución Española
+badajoz,EX,2027-12-08,national,Inmaculada Concepción
+badajoz,EX,2027-12-25,regional,Natividad del Señor
+baleares,IB,2027-01-01,national,Año nuevo
+baleares,IB,2027-01-06,national,Epifanía del Señor
+baleares,IB,2027-03-01,regional,Día de las Islas Baleares
+baleares,IB,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+baleares,IB,2027-10-12,national,Fiesta Nacional Española
+baleares,IB,2027-11-01,national,Día de Todos los Santos
+baleares,IB,2027-12-06,national,Día de la Constitución Española
+baleares,IB,2027-12-08,national,Inmaculada Concepción
+baleares,IB,2027-12-25,regional,Natividad del Señor
+barcelona,CT,2027-01-01,national,Año nuevo
+barcelona,CT,2027-01-06,national,Epifanía del Señor
+barcelona,CT,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+barcelona,CT,2027-09-24,local,La Mercè
+barcelona,CT,2027-10-12,national,Fiesta Nacional Española
+barcelona,CT,2027-11-01,national,Día de Todos los Santos
+barcelona,CT,2027-12-06,national,Día de la Constitución Española
+barcelona,CT,2027-12-08,national,Inmaculada Concepción
+barcelona,CT,2027-12-25,regional,Natividad del Señor
+bilbao,PV,2027-01-01,national,Año nuevo
+bilbao,PV,2027-01-06,national,Epifanía del Señor
+bilbao,PV,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+bilbao,PV,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+bilbao,PV,2027-10-12,national,Fiesta Nacional Española
+bilbao,PV,2027-10-25,regional,Día del País Vasco
+bilbao,PV,2027-11-01,national,Día de Todos los Santos
+bilbao,PV,2027-12-06,national,Día de la Constitución Española
+bilbao,PV,2027-12-08,national,Inmaculada Concepción
+burgos,CL,2027-01-01,national,Año nuevo
+burgos,CL,2027-01-06,national,Epifanía del Señor
+burgos,CL,2027-04-23,regional,Día de Castilla León
+burgos,CL,2027-06-29,local,San Pedro
+burgos,CL,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+burgos,CL,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+burgos,CL,2027-10-12,national,Fiesta Nacional Española
+burgos,CL,2027-11-01,national,Día de Todos los Santos
+burgos,CL,2027-12-06,national,Día de la Constitución Española
+burgos,CL,2027-12-08,national,Inmaculada Concepción
+burgos,CL,2027-12-25,regional,Natividad del Señor
+caceres,EX,2027-01-01,national,Año nuevo
+caceres,EX,2027-01-06,national,Epifanía del Señor
+caceres,EX,2027-05-01,regional,Fiesta del Trabajo
+caceres,EX,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+caceres,EX,2027-09-08,regional,Día de Extremadura
+caceres,EX,2027-10-12,national,Fiesta Nacional Española
+caceres,EX,2027-11-01,national,Día de Todos los Santos
+caceres,EX,2027-12-06,national,Día de la Constitución Española
+caceres,EX,2027-12-08,national,Inmaculada Concepción
+caceres,EX,2027-12-25,regional,Natividad del Señor
+cadiz,AN,2027-01-01,national,Año nuevo
+cadiz,AN,2027-01-06,national,Epifanía del Señor
+cadiz,AN,2027-03-01,regional,Día de Andalucía (se traslada al lunes)
+cadiz,AN,2027-05-01,regional,Día del trabajo
+cadiz,AN,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+cadiz,AN,2027-10-07,local,Virgen del Rosario
+cadiz,AN,2027-10-12,national,Fiesta Nacional Española
+cadiz,AN,2027-11-01,national,Día de Todos los Santos
+cadiz,AN,2027-12-06,national,Día de la Constitución Española
+cadiz,AN,2027-12-08,national,Inmaculada Concepción
+cadiz,AN,2027-12-25,regional,Natividad del Señor
+cantabria,CB,2027-01-01,national,Año nuevo
+cantabria,CB,2027-01-06,national,Epifanía del Señor
+cantabria,CB,2027-05-01,regional,Fiesta del Trabajo
+cantabria,CB,2027-07-28,regional,Día de las Instituciones
+cantabria,CB,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+cantabria,CB,2027-09-15,regional,Día de la Bien Aparecida
+cantabria,CB,2027-10-12,national,Fiesta Nacional Española
+cantabria,CB,2027-11-01,national,Día de Todos los Santos
+cantabria,CB,2027-12-06,national,Día de la Constitución Española
+cantabria,CB,2027-12-08,national,Inmaculada Concepción
+castellon,VC,2027-01-01,national,Año nuevo
+castellon,VC,2027-01-06,national,Epifanía del Señor
+castellon,VC,2027-03-19,regional,San José
+castellon,VC,2027-03-29,local,Fiestas de la Magdalena (se traslada al lunes)
+castellon,VC,2027-05-01,regional,Fiesta del Trabajo
+castellon,VC,2027-06-29,local,San Pedro
+castellon,VC,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+castellon,VC,2027-10-12,national,Fiesta Nacional Española
+castellon,VC,2027-11-01,national,Día de Todos los Santos
+castellon,VC,2027-12-06,national,Día de la Constitución Española
+castellon,VC,2027-12-08,national,Inmaculada Concepción
+ceuta,CE,2027-01-01,national,Año nuevo
+ceuta,CE,2027-01-06,national,Epifanía del Señor
+ceuta,CE,2027-05-01,regional,Fiesta del Trabajo
+ceuta,CE,2027-06-14,local,San Antonio (se traslada al lunes)
+ceuta,CE,2027-08-05,local,Nuestra Señora de África
+ceuta,CE,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+ceuta,CE,2027-10-12,national,Fiesta Nacional Española
+ceuta,CE,2027-11-01,national,Día de Todos los Santos
+ceuta,CE,2027-12-06,national,Día de la Constitución Española
+ceuta,CE,2027-12-08,national,Inmaculada Concepción
+ceuta,CE,2027-12-25,regional,Natividad del Señor
+ciudad-real,CM,2027-01-01,national,Año nuevo
+ciudad-real,CM,2027-01-06,national,Epifanía del Señor
+ciudad-real,CM,2027-03-19,regional,San José
+ciudad-real,CM,2027-05-31,regional,Día de la Región de Castilla la Mancha
+ciudad-real,CM,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+ciudad-real,CM,2027-10-12,national,Fiesta Nacional Española
+ciudad-real,CM,2027-11-01,national,Día de Todos los Santos
+ciudad-real,CM,2027-12-06,national,Día de la Constitución Española
+ciudad-real,CM,2027-12-08,national,Inmaculada Concepción
+cordoba,AN,2027-01-01,national,Año nuevo
+cordoba,AN,2027-01-06,national,Epifanía del Señor
+cordoba,AN,2027-03-01,regional,Día de Andalucía (se traslada al lunes)
+cordoba,AN,2027-05-01,regional,Día del trabajo
+cordoba,AN,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+cordoba,AN,2027-09-08,local,Virgen de Guadalupe
+cordoba,AN,2027-10-12,national,Fiesta Nacional Española
+cordoba,AN,2027-10-25,local,San Rafael (se traslada al lunes)
+cordoba,AN,2027-11-01,national,Día de Todos los Santos
+cordoba,AN,2027-12-06,national,Día de la Constitución Española
+cordoba,AN,2027-12-08,national,Inmaculada Concepción
+cordoba,AN,2027-12-25,regional,Natividad del Señor
+cuenca,CM,2027-01-01,national,Año nuevo
+cuenca,CM,2027-01-06,national,Epifanía del Señor
+cuenca,CM,2027-03-19,regional,San José
+cuenca,CM,2027-05-31,regional,Día de la Región de Castilla la Mancha
+cuenca,CM,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+cuenca,CM,2027-10-12,national,Fiesta Nacional Española
+cuenca,CM,2027-11-01,national,Día de Todos los Santos
+cuenca,CM,2027-12-06,national,Día de la Constitución Española
+cuenca,CM,2027-12-08,national,Inmaculada Concepción
+gijon,AS,2027-01-01,national,Año nuevo
+gijon,AS,2027-01-06,national,Epifanía del Señor
+gijon,AS,2027-05-01,regional,Fiesta del Trabajo
+gijon,AS,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+gijon,AS,2027-09-08,regional,Día de Asturias
+gijon,AS,2027-10-12,national,Fiesta Nacional Española
+gijon,AS,2027-11-01,national,Día de Todos los Santos
+gijon,AS,2027-12-06,national,Día de la Constitución Española
+gijon,AS,2027-12-08,national,Inmaculada Concepción
+gijon,AS,2027-12-25,regional,Natividad del Señor
+girona,CT,2027-01-01,national,Año nuevo
+girona,CT,2027-01-06,national,Epifanía del Señor
+girona,CT,2027-07-26,local,Sant Jaume (se traslada al lunes)
+girona,CT,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+girona,CT,2027-10-12,national,Fiesta Nacional Española
+girona,CT,2027-10-29,local,Sant Narcís
+girona,CT,2027-11-01,national,Día de Todos los Santos
+girona,CT,2027-12-06,national,Día de la Constitución Española
+girona,CT,2027-12-08,national,Inmaculada Concepción
+girona,CT,2027-12-25,regional,Natividad del Señor
+granada,AN,2027-01-01,national,Año nuevo
+granada,AN,2027-01-06,national,Epifanía del Señor
+granada,AN,2027-03-01,regional,Día de Andalucía (se traslada al lunes)
+granada,AN,2027-05-01,regional,Día del trabajo
+granada,AN,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+granada,AN,2027-09-15,local,Nuestra Señora de las Angustias
+granada,AN,2027-10-12,national,Fiesta Nacional Española
+granada,AN,2027-11-01,national,Día de Todos los Santos
+granada,AN,2027-12-06,national,Día de la Constitución Española
+granada,AN,2027-12-08,national,Inmaculada Concepción
+granada,AN,2027-12-25,regional,Natividad del Señor
+guadalajara,CM,2027-01-01,national,Año nuevo
+guadalajara,CM,2027-01-06,national,Epifanía del Señor
+guadalajara,CM,2027-03-19,regional,San José
+guadalajara,CM,2027-05-31,regional,Día de la Región de Castilla la Mancha
+guadalajara,CM,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+guadalajara,CM,2027-10-12,national,Fiesta Nacional Española
+guadalajara,CM,2027-11-01,national,Día de Todos los Santos
+guadalajara,CM,2027-12-06,national,Día de la Constitución Española
+guadalajara,CM,2027-12-08,national,Inmaculada Concepción
+guipuzcoa,PV,2027-01-01,national,Año nuevo
+guipuzcoa,PV,2027-01-06,national,Epifanía del Señor
+guipuzcoa,PV,2027-01-20,local,San Sebastián
+guipuzcoa,PV,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+guipuzcoa,PV,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+guipuzcoa,PV,2027-09-09,local,Ntra. Sra. De Aranzazu
+guipuzcoa,PV,2027-10-12,national,Fiesta Nacional Española
+guipuzcoa,PV,2027-10-25,regional,Día del País Vasco
+guipuzcoa,PV,2027-11-01,national,Día de Todos los Santos
+guipuzcoa,PV,2027-12-06,national,Día de la Constitución Española
+guipuzcoa,PV,2027-12-08,national,Inmaculada Concepción
+huelva,AN,2027-01-01,national,Año nuevo
+huelva,AN,2027-01-06,national,Epifanía del Señor
+huelva,AN,2027-03-01,regional,Día de Andalucía (se traslada al lunes)
+huelva,AN,2027-05-01,regional,Día del trabajo
+huelva,AN,2027-08-03,local,Fiestas Colombinas
+huelva,AN,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+huelva,AN,2027-09-08,local,Nuestra Señora de la Cinta
+huelva,AN,2027-10-12,national,Fiesta Nacional Española
+huelva,AN,2027-11-01,national,Día de Todos los Santos
+huelva,AN,2027-12-06,national,Día de la Constitución Española
+huelva,AN,2027-12-08,national,Inmaculada Concepción
+huelva,AN,2027-12-25,regional,Natividad del Señor
+huesca,AR,2027-01-01,national,Año nuevo
+huesca,AR,2027-01-06,national,Epifanía del Señor
+huesca,AR,2027-01-22,local,San Vicente
+huesca,AR,2027-04-23,regional,San Jorge. Día de Aragón
+huesca,AR,2027-05-01,regional,Fiesta del Trabajo
+huesca,AR,2027-08-10,local,San Lorenzo
+huesca,AR,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+huesca,AR,2027-10-12,national,Fiesta Nacional Española
+huesca,AR,2027-11-01,national,Día de Todos los Santos
+huesca,AR,2027-12-06,national,Día de la Constitución Española
+huesca,AR,2027-12-08,national,Inmaculada Concepción
+huesca,AR,2027-12-25,regional,Natividad del Señor
+jaen,AN,2027-01-01,national,Año nuevo
+jaen,AN,2027-01-06,national,Epifanía del Señor
+jaen,AN,2027-03-01,regional,Día de Andalucía (se traslada al lunes)
+jaen,AN,2027-05-01,regional,Día del trabajo
+jaen,AN,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+jaen,AN,2027-10-12,national,Fiesta Nacional Española
+jaen,AN,2027-10-18,local,San Lucas
+jaen,AN,2027-11-01,national,Día de Todos los Santos
+jaen,AN,2027-11-25,local,Fiesta Local
+jaen,AN,2027-12-06,national,Día de la Constitución Española
+jaen,AN,2027-12-08,national,Inmaculada Concepción
+jaen,AN,2027-12-25,regional,Natividad del Señor
+la-coruna,GA,2027-01-01,national,Año nuevo
+la-coruna,GA,2027-01-06,national,Epifanía del Señor
+la-coruna,GA,2027-03-19,regional,San José
+la-coruna,GA,2027-05-17,regional,Día de las letras gallegas
+la-coruna,GA,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+la-coruna,GA,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+la-coruna,GA,2027-10-07,local,Virgen del Rosario
+la-coruna,GA,2027-10-12,national,Fiesta Nacional Española
+la-coruna,GA,2027-11-01,national,Día de Todos los Santos
+la-coruna,GA,2027-12-06,national,Día de la Constitución Española
+la-coruna,GA,2027-12-08,national,Inmaculada Concepción
+la-rioja,RI,2027-01-01,national,Año nuevo
+la-rioja,RI,2027-01-06,national,Epifanía del Señor
+la-rioja,RI,2027-06-09,regional,Día de La Rioja
+la-rioja,RI,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+la-rioja,RI,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+la-rioja,RI,2027-10-12,national,Fiesta Nacional Española
+la-rioja,RI,2027-11-01,national,Día de Todos los Santos
+la-rioja,RI,2027-12-06,national,Día de la Constitución Española
+la-rioja,RI,2027-12-08,national,Inmaculada Concepción
+las-palmas,CN,2027-01-01,national,Año nuevo
+las-palmas,CN,2027-01-06,national,Epifanía del Señor
+las-palmas,CN,2027-05-01,regional,Fiesta del Trabajo
+las-palmas,CN,2027-05-31,regional,Día de Canarias (se traslada al lunes)
+las-palmas,CN,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+las-palmas,CN,2027-10-12,national,Fiesta Nacional Española
+las-palmas,CN,2027-11-01,national,Día de Todos los Santos
+las-palmas,CN,2027-12-06,national,Día de la Constitución Española
+las-palmas,CN,2027-12-08,national,Inmaculada Concepción
+las-palmas,CN,2027-12-25,regional,Natividad del Señor
+leon,CL,2027-01-01,national,Año nuevo
+leon,CL,2027-01-06,national,Epifanía del Señor
+leon,CL,2027-04-23,regional,Día de Castilla León
+leon,CL,2027-06-24,local,San Juan
+leon,CL,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+leon,CL,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+leon,CL,2027-10-12,national,Fiesta Nacional Española
+leon,CL,2027-11-01,national,Día de Todos los Santos
+leon,CL,2027-12-06,national,Día de la Constitución Española
+leon,CL,2027-12-08,national,Inmaculada Concepción
+leon,CL,2027-12-25,regional,Natividad del Señor
+lleida,CT,2027-01-01,national,Año nuevo
+lleida,CT,2027-01-06,national,Epifanía del Señor
+lleida,CT,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+lleida,CT,2027-09-29,local,San Miguel
+lleida,CT,2027-10-12,national,Fiesta Nacional Española
+lleida,CT,2027-11-01,national,Día de Todos los Santos
+lleida,CT,2027-12-06,national,Día de la Constitución Española
+lleida,CT,2027-12-08,national,Inmaculada Concepción
+lleida,CT,2027-12-25,regional,Natividad del Señor
+lugo,GA,2027-01-01,national,Año nuevo
+lugo,GA,2027-01-06,national,Epifanía del Señor
+lugo,GA,2027-03-19,regional,San José
+lugo,GA,2027-05-17,regional,Día de las letras gallegas
+lugo,GA,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+lugo,GA,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+lugo,GA,2027-10-05,local,San Froilán
+lugo,GA,2027-10-12,national,Fiesta Nacional Española
+lugo,GA,2027-11-01,national,Día de Todos los Santos
+lugo,GA,2027-12-06,national,Día de la Constitución Española
+lugo,GA,2027-12-08,national,Inmaculada Concepción
+madrid,MD,2027-01-01,national,Año nuevo
+madrid,MD,2027-01-06,national,Epifanía del Señor
+madrid,MD,2027-05-03,regional,Día de la Comunidad de Madrid (se traslada al lunes)
+madrid,MD,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+madrid,MD,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+madrid,MD,2027-09-09,local,Santa María de la Cabeza
+madrid,MD,2027-10-12,national,Fiesta Nacional Española
+madrid,MD,2027-11-01,national,Día de Todos los Santos
+madrid,MD,2027-11-09,local,Nuestra Señora de la Almudena
+madrid,MD,2027-12-06,national,Día de la Constitución Española
+madrid,MD,2027-12-08,national,Inmaculada Concepción
+malaga,AN,2027-01-01,national,Año nuevo
+malaga,AN,2027-01-06,national,Epifanía del Señor
+malaga,AN,2027-03-01,regional,Día de Andalucía (se traslada al lunes)
+malaga,AN,2027-05-01,regional,Día del trabajo
+malaga,AN,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+malaga,AN,2027-08-19,local,Toma de Málaga por los Reyes Católicos
+malaga,AN,2027-09-08,local,Virgen de la Victoria
+malaga,AN,2027-10-12,national,Fiesta Nacional Española
+malaga,AN,2027-11-01,national,Día de Todos los Santos
+malaga,AN,2027-12-06,national,Día de la Constitución Española
+malaga,AN,2027-12-08,national,Inmaculada Concepción
+malaga,AN,2027-12-25,regional,Natividad del Señor
+melilla,ML,2027-01-01,national,Año nuevo
+melilla,ML,2027-01-06,national,Epifanía del Señor
+melilla,ML,2027-03-19,regional,San José
+melilla,ML,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+melilla,ML,2027-09-08,local,Virgen de la Victoria
+melilla,ML,2027-09-17,local,Día de Melilla
+melilla,ML,2027-10-12,national,Fiesta Nacional Española
+melilla,ML,2027-11-01,national,Día de Todos los Santos
+melilla,ML,2027-12-06,national,Día de la Constitución Española
+melilla,ML,2027-12-08,national,Inmaculada Concepción
+melilla,ML,2027-12-25,regional,Natividad del Señor
+murcia,MC,2027-01-01,national,Año nuevo
+murcia,MC,2027-01-06,national,Epifanía del Señor
+murcia,MC,2027-03-19,regional,San José
+murcia,MC,2027-05-01,regional,Fiesta del Trabajo
+murcia,MC,2027-06-09,regional,Día de la Región de Murcia
+murcia,MC,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+murcia,MC,2027-09-13,local,La Bien Aparecida
+murcia,MC,2027-10-12,national,Fiesta Nacional Española
+murcia,MC,2027-11-01,national,Día de Todos los Santos
+murcia,MC,2027-12-06,national,Día de la Constitución Española
+murcia,MC,2027-12-08,national,Inmaculada Concepción
+navarra,NC,2027-01-01,national,Año nuevo
+navarra,NC,2027-01-06,national,Epifanía del Señor
+navarra,NC,2027-03-19,regional,San José
+navarra,NC,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+navarra,NC,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+navarra,NC,2027-10-12,national,Fiesta Nacional Española
+navarra,NC,2027-11-01,national,Día de Todos los Santos
+navarra,NC,2027-12-06,national,Día de la Constitución Española
+navarra,NC,2027-12-08,national,Inmaculada Concepción
+navarra,NC,2027-12-25,regional,Natividad del Señor
+ourense,GA,2027-01-01,national,Año nuevo
+ourense,GA,2027-01-06,national,Epifanía del Señor
+ourense,GA,2027-03-19,regional,San José
+ourense,GA,2027-05-17,regional,Día de las letras gallegas
+ourense,GA,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+ourense,GA,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+ourense,GA,2027-10-12,national,Fiesta Nacional Española
+ourense,GA,2027-11-01,national,Día de Todos los Santos
+ourense,GA,2027-11-11,local,San Martín
+ourense,GA,2027-12-06,national,Día de la Constitución Española
+ourense,GA,2027-12-08,national,Inmaculada Concepción
+palencia,CL,2027-01-01,national,Año nuevo
+palencia,CL,2027-01-06,national,Epifanía del Señor
+palencia,CL,2027-02-02,local,Virgen de la Calle
+palencia,CL,2027-04-23,regional,Día de Castilla León
+palencia,CL,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+palencia,CL,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+palencia,CL,2027-09-02,local,San Antolín
+palencia,CL,2027-10-12,national,Fiesta Nacional Española
+palencia,CL,2027-11-01,national,Día de Todos los Santos
+palencia,CL,2027-12-06,national,Día de la Constitución Española
+palencia,CL,2027-12-08,national,Inmaculada Concepción
+palencia,CL,2027-12-25,regional,Natividad del Señor
+pontevedra,GA,2027-01-01,national,Año nuevo
+pontevedra,GA,2027-01-06,national,Epifanía del Señor
+pontevedra,GA,2027-03-19,regional,San José
+pontevedra,GA,2027-05-17,regional,Día de las letras gallegas
+pontevedra,GA,2027-07-12,local,San Bieito (se traslada al lunes)
+pontevedra,GA,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+pontevedra,GA,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+pontevedra,GA,2027-10-12,national,Fiesta Nacional Española
+pontevedra,GA,2027-11-01,national,Día de Todos los Santos
+pontevedra,GA,2027-12-06,national,Día de la Constitución Española
+pontevedra,GA,2027-12-08,national,Inmaculada Concepción
+salamanca,CL,2027-01-01,national,Año nuevo
+salamanca,CL,2027-01-06,national,Epifanía del Señor
+salamanca,CL,2027-04-23,regional,Día de Castilla León
+salamanca,CL,2027-06-14,local,San Juan de Sahagún (se traslada al lunes)
+salamanca,CL,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+salamanca,CL,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+salamanca,CL,2027-09-08,local,Virgen de la Vega
+salamanca,CL,2027-10-12,national,Fiesta Nacional Española
+salamanca,CL,2027-11-01,national,Día de Todos los Santos
+salamanca,CL,2027-12-06,national,Día de la Constitución Española
+salamanca,CL,2027-12-08,national,Inmaculada Concepción
+salamanca,CL,2027-12-25,regional,Natividad del Señor
+san-sebastian,PV,2027-01-01,national,Año nuevo
+san-sebastian,PV,2027-01-06,national,Epifanía del Señor
+san-sebastian,PV,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+san-sebastian,PV,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+san-sebastian,PV,2027-10-12,national,Fiesta Nacional Española
+san-sebastian,PV,2027-10-25,regional,Día del País Vasco
+san-sebastian,PV,2027-11-01,national,Día de Todos los Santos
+san-sebastian,PV,2027-12-06,national,Día de la Constitución Española
+san-sebastian,PV,2027-12-08,national,Inmaculada Concepción
+santa-cruz-de-tenerife,CN,2027-01-01,national,Año nuevo
+santa-cruz-de-tenerife,CN,2027-01-06,national,Epifanía del Señor
+santa-cruz-de-tenerife,CN,2027-05-01,regional,Fiesta del Trabajo
+santa-cruz-de-tenerife,CN,2027-05-03,local,Día de la Cruz
+santa-cruz-de-tenerife,CN,2027-05-31,regional,Día de Canarias (se traslada al lunes)
+santa-cruz-de-tenerife,CN,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+santa-cruz-de-tenerife,CN,2027-10-12,national,Fiesta Nacional Española
+santa-cruz-de-tenerife,CN,2027-11-01,national,Día de Todos los Santos
+santa-cruz-de-tenerife,CN,2027-12-06,national,Día de la Constitución Española
+santa-cruz-de-tenerife,CN,2027-12-08,national,Inmaculada Concepción
+santa-cruz-de-tenerife,CN,2027-12-25,regional,Natividad del Señor
+segovia,CL,2027-01-01,national,Año nuevo
+segovia,CL,2027-01-06,national,Epifanía del Señor
+segovia,CL,2027-04-23,regional,Día de Castilla León
+segovia,CL,2027-06-29,local,San Pedro
+segovia,CL,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+segovia,CL,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+segovia,CL,2027-10-12,national,Fiesta Nacional Española
+segovia,CL,2027-10-25,local,San Frutos
+segovia,CL,2027-11-01,national,Día de Todos los Santos
+segovia,CL,2027-12-06,national,Día de la Constitución Española
+segovia,CL,2027-12-08,national,Inmaculada Concepción
+segovia,CL,2027-12-25,regional,Natividad del Señor
+sevilla,AN,2027-01-01,national,Año nuevo
+sevilla,AN,2027-01-06,national,Epifanía del Señor
+sevilla,AN,2027-03-01,regional,Día de Andalucía (se traslada al lunes)
+sevilla,AN,2027-05-01,regional,Día del trabajo
+sevilla,AN,2027-05-31,local,San Fernando (se traslada al lunes)
+sevilla,AN,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+sevilla,AN,2027-10-12,national,Fiesta Nacional Española
+sevilla,AN,2027-11-01,national,Día de Todos los Santos
+sevilla,AN,2027-12-06,national,Día de la Constitución Española
+sevilla,AN,2027-12-08,national,Inmaculada Concepción
+sevilla,AN,2027-12-25,regional,Natividad del Señor
+soria,CL,2027-01-01,national,Año nuevo
+soria,CL,2027-01-06,national,Epifanía del Señor
+soria,CL,2027-04-23,regional,Día de Castilla León
+soria,CL,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+soria,CL,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+soria,CL,2027-10-04,local,San Saturio (se traslada al lunes)
+soria,CL,2027-10-12,national,Fiesta Nacional Española
+soria,CL,2027-11-01,national,Día de Todos los Santos
+soria,CL,2027-12-06,national,Día de la Constitución Española
+soria,CL,2027-12-08,national,Inmaculada Concepción
+soria,CL,2027-12-25,regional,Natividad del Señor
+tarragona,CT,2027-01-01,national,Año nuevo
+tarragona,CT,2027-01-06,national,Epifanía del Señor
+tarragona,CT,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+tarragona,CT,2027-08-19,local,Sant Magí
+tarragona,CT,2027-09-23,local,La Mercè
+tarragona,CT,2027-10-12,national,Fiesta Nacional Española
+tarragona,CT,2027-11-01,national,Día de Todos los Santos
+tarragona,CT,2027-12-06,national,Día de la Constitución Española
+tarragona,CT,2027-12-08,national,Inmaculada Concepción
+tarragona,CT,2027-12-25,regional,Natividad del Señor
+teruel,AR,2027-01-01,national,Año nuevo
+teruel,AR,2027-01-06,national,Epifanía del Señor
+teruel,AR,2027-04-23,regional,San Jorge. Día de Aragón
+teruel,AR,2027-05-01,regional,Fiesta del Trabajo
+teruel,AR,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+teruel,AR,2027-10-12,national,Fiesta Nacional Española
+teruel,AR,2027-11-01,national,Día de Todos los Santos
+teruel,AR,2027-12-06,national,Día de la Constitución Española
+teruel,AR,2027-12-08,national,Inmaculada Concepción
+teruel,AR,2027-12-25,regional,Natividad del Señor
+toledo,CM,2027-01-01,national,Año nuevo
+toledo,CM,2027-01-06,national,Epifanía del Señor
+toledo,CM,2027-03-19,regional,San José
+toledo,CM,2027-05-31,regional,Día de la Región de Castilla la Mancha
+toledo,CM,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+toledo,CM,2027-10-12,national,Fiesta Nacional Española
+toledo,CM,2027-11-01,national,Día de Todos los Santos
+toledo,CM,2027-12-06,national,Día de la Constitución Española
+toledo,CM,2027-12-08,national,Inmaculada Concepción
+valencia,VC,2027-01-01,national,Año nuevo
+valencia,VC,2027-01-06,national,Epifanía del Señor
+valencia,VC,2027-01-07,local,Fiesta Local
+valencia,VC,2027-01-22,local,San Vicente Ferrer
+valencia,VC,2027-03-19,regional,San José
+valencia,VC,2027-05-01,regional,Fiesta del Trabajo
+valencia,VC,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+valencia,VC,2027-10-12,national,Fiesta Nacional Española
+valencia,VC,2027-11-01,national,Día de Todos los Santos
+valencia,VC,2027-12-06,national,Día de la Constitución Española
+valencia,VC,2027-12-08,national,Inmaculada Concepción
+valladolid,CL,2027-01-01,national,Año nuevo
+valladolid,CL,2027-01-06,national,Epifanía del Señor
+valladolid,CL,2027-04-23,regional,Día de Castilla León
+valladolid,CL,2027-05-13,local,San Pedro Regalado
+valladolid,CL,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+valladolid,CL,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+valladolid,CL,2027-09-08,local,Nuestra Sra. de San Lorenzo
+valladolid,CL,2027-10-12,national,Fiesta Nacional Española
+valladolid,CL,2027-11-01,national,Día de Todos los Santos
+valladolid,CL,2027-12-06,national,Día de la Constitución Española
+valladolid,CL,2027-12-08,national,Inmaculada Concepción
+valladolid,CL,2027-12-25,regional,Natividad del Señor
+vizcaya,PV,2027-01-01,national,Año nuevo
+vizcaya,PV,2027-01-06,national,Epifanía del Señor
+vizcaya,PV,2027-07-05,local,San Valentín de Berriochoa (se traslada al lunes)
+vizcaya,PV,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+vizcaya,PV,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+vizcaya,PV,2027-10-12,national,Fiesta Nacional Española
+vizcaya,PV,2027-10-25,regional,Día del País Vasco
+vizcaya,PV,2027-11-01,national,Día de Todos los Santos
+vizcaya,PV,2027-12-06,national,Día de la Constitución Española
+vizcaya,PV,2027-12-08,national,Inmaculada Concepción
+zamora,CL,2027-01-01,national,Año nuevo
+zamora,CL,2027-01-06,national,Epifanía del Señor
+zamora,CL,2027-04-23,regional,Día de Castilla León
+zamora,CL,2027-06-29,local,San Pedro
+zamora,CL,2027-07-26,regional,Santiago Apostol (se traslada al lunes)
+zamora,CL,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+zamora,CL,2027-10-12,national,Fiesta Nacional Española
+zamora,CL,2027-11-01,national,Día de Todos los Santos
+zamora,CL,2027-12-06,national,Día de la Constitución Española
+zamora,CL,2027-12-08,national,Inmaculada Concepción
+zamora,CL,2027-12-25,regional,Natividad del Señor
+zaragoza,AR,2027-01-01,national,Año nuevo
+zaragoza,AR,2027-01-06,national,Epifanía del Señor
+zaragoza,AR,2027-01-29,local,San Valero
+zaragoza,AR,2027-03-05,local,Cincomarzada
+zaragoza,AR,2027-04-23,regional,San Jorge. Día de Aragón
+zaragoza,AR,2027-05-01,regional,Fiesta del Trabajo
+zaragoza,AR,2027-08-16,national,Asunción de la Virgen (se traslada al lunes)
+zaragoza,AR,2027-10-12,national,Fiesta Nacional Española
+zaragoza,AR,2027-11-01,national,Día de Todos los Santos
+zaragoza,AR,2027-12-06,national,Día de la Constitución Española
+zaragoza,AR,2027-12-08,national,Inmaculada Concepción
+zaragoza,AR,2027-12-25,regional,Natividad del Señor

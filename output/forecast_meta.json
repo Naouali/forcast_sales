@@ -1,0 +1,17 @@
+{
+  "horizon_days": 31,
+  "window": [
+    "2015-07-01",
+    "2015-07-31"
+  ],
+  "conformal_factor": 1.8522,
+  "n_stores": 1115,
+  "eval_metric": "wmape",
+  "boost_rounds": 1634,
+  "store_level_mae": 674.14,
+  "store_level_wmape": 9.585,
+  "store_level_smape": 9.657,
+  "interval_coverage_pct": 81.84,
+  "daily_total_mape": 6.471,
+  "daily_total_wmape": 6.346
+}

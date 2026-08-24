@@ -1,0 +1,44 @@
+{
+  "horizon_days": 42,
+  "n_folds": 3,
+  "summary": {
+    "mae": {
+      "LightGBM": 564.132,
+      "StoreDOWMean": 1299.955,
+      "SeasonalNaive364": 1328.427
+    },
+    "rmse": {
+      "LightGBM": 835.704,
+      "StoreDOWMean": 1735.372,
+      "SeasonalNaive364": 2212.757
+    },
+    "wmape": {
+      "LightGBM": 7.711,
+      "StoreDOWMean": 17.763,
+      "SeasonalNaive364": 18.023
+    },
+    "smape": {
+      "LightGBM": 7.836,
+      "StoreDOWMean": 17.877,
+      "SeasonalNaive364": 24.177
+    }
+  },
+  "n_stores": 1115,
+  "objective": "regression_l1 (== minimising global WMAPE)",
+  "eval_metric": "wmape",
+  "early_stop_rounds_per_fold": {
+    "0": 1447,
+    "1": 1570,
+    "2": 1145,
+    "autumn0": 1484,
+    "autumn1": 1277
+  },
+  "uplift_vs_seasonal_naive_pct": 57.53,
+  "uplift_vs_seasonal_naive_wmape_pct": 57.21,
+  "p10_p90_coverage_pct": 65.32,
+  "pinball": {
+    "0.1": 121.872,
+    "0.5": 264.172,
+    "0.9": 145.114
+  }
+}

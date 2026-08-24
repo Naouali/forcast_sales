@@ -1,0 +1,15 @@
+group,segment,complement,wmape,err_share_pct,bias_pct,n
+weekday,Mon,False,12.531,24.31,-2.39,360
+weekday,Tue,False,10.137,18.64,-2.27,390
+weekday,Wed,False,7.871,13.73,-1.89,390
+weekday,Thu,False,8.964,15.17,0.31,373
+weekday,Fri,False,8.094,14.49,1.52,390
+weekday,Sat,False,9.056,13.67,0.35,390
+promo,promo,False,9.344,53.16,-3.97,1063
+promo,no promo,True,9.708,46.84,2.96,1230
+holiday,state holiday,False,13.087,0.16,12.94,3
+holiday,normal day,True,9.507,99.84,-0.81,2290
+school,school holiday,False,10.786,23.74,-1.48,455
+school,term time,True,9.174,76.26,-0.61,1838
+regime,summer break,False,11.22,19.22,-1.83,360
+regime,short break,False,10.786,23.74,-1.48,455
